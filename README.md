@@ -61,14 +61,13 @@ The app has no AI keys in it. Answers come from the Calmly service: every Mac ge
 git clone https://github.com/calmlyapp/verve-ai-alternative.git
 cd verve-ai-alternative
 ./build.sh
-open "app/build/Calmly Open.app"
+open "build/Calmly Open.app"
 ```
 
 Needs macOS 14+ and the Xcode command line tools (`xcode-select --install`). On first use macOS asks for **Screen & System Audio Recording** (to hear the call) and **Speech Recognition** (to transcribe it on your Mac).
 
 **Shortcuts:** ⌥Space show/hide · ⌘⇧L listen · ⌘⇧↩ solve what's on screen
 
-The app's code lives in [calmlyapp/ai-interview-copilot](https://github.com/calmlyapp/ai-interview-copilot) and is pulled in by `build.sh`.
 
 ## Other alternatives
 
